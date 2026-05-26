@@ -1,0 +1,10 @@
+# Archivos que Docker NO debe incluir en la imagen
+.git
+.gitignore
+README.md
+*.md
+node_modules
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

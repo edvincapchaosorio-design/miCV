@@ -1,0 +1,27 @@
+services:
+  cv:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cv_edvin_capcha
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    develop:
+      watch:
+        - action: sync
+          path: ./index.html
+          target: /usr/share/nginx/html/index.html
+        - action: sync
+          path: ./style.css
+          target: /usr/share/nginx/html/style.css
+        - action: sync
+          path: ./script.js
+          target: /usr/share/nginx/html/script.js
+        - action: sync
+          path: ./logo.webp
+          target: /usr/share/nginx/html/logo.webp
+
+networks:
+  default:
+    name: cv_network

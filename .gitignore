@@ -1,0 +1,16 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.tmp
+
+# Dependencias (si en algún momento agregas npm)
+node_modules/
+
+# Variables de entorno
+.env
+.env.local
+.env.*

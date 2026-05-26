@@ -1,0 +1,2440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edvin Capcha Osorio — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="progress-bar" id="progressBar"></div>
+
+  <nav id="mainNav">
+    <div class="nav-center">
+      <span class="nav-page-indicator" id="currentPageLabel">— INIT —</span>
+    </div>
+    <div class="nav-actions">
+      <span class="counter-badge" id="pageCounter">50 PÁGINAS</span>
+      <button class="btn-print" onclick="window.print()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/>
+          <path d="M6 14h12v8H6z"/>
+        </svg>
+        Exportar PDF
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-shell">
+
+    <aside id="sidebar">
+      <canvas id="matrixCanvas"></canvas>
+
+      <div class="profile-zone">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <img src="logo.webp" alt="Foto de perfil">
+          </div>
+        </div>
+        <h1 class="profile-name">Edvin Capcha<br>Osorio</h1>
+        <p class="profile-role">Ing. en Sistemas — 3er Año</p>
+        <div class="status-dot">
+          <span class="dot pulse"></span>
+          <span>Disponible para prácticas</span>
+        </div>
+      </div>
+
+      <nav class="side-nav">
+        <p class="side-nav-label">NAVEGACIÓN</p>
+        <a href="#p01" class="side-link active" data-page="01">Perfil</a>
+        <a href="#p02" class="side-link" data-page="02">Sobre Mí</a>
+        <a href="#p03" class="side-link" data-page="03">Educación</a>
+        <a href="#p04" class="side-link" data-page="04">Habilidades</a>
+        <a href="#p05" class="side-link" data-page="05">Proyectos</a>
+        <a href="#p06" class="side-link" data-page="06">Logros</a>
+        <a href="#p07" class="side-link" data-page="07">Certificaciones</a>
+        <a href="#p08" class="side-link" data-page="08">Voluntariado</a>
+        <a href="#p09" class="side-link" data-page="09">Idiomas</a>
+        <a href="#p10" class="side-link" data-page="10">Contacto</a>
+        <a href="#p11" class="side-link" data-page="11">Exp. Laboral</a>
+        <a href="#p12" class="side-link" data-page="12">Infraestructura</a>
+        <a href="#p13" class="side-link" data-page="13">Backend Dev</a>
+        <a href="#p14" class="side-link" data-page="14">Redes Avanzadas</a>
+        <a href="#p15" class="side-link" data-page="15">Dev Ops</a>
+        <a href="#p16" class="side-link" data-page="16">Seguridad IT</a>
+        <a href="#p17" class="side-link" data-page="17">Base de Datos</a>
+        <a href="#p18" class="side-link" data-page="18">Análisis Sistemas</a>
+        <a href="#p19" class="side-link" data-page="19">Testing</a>
+        <a href="#p20" class="side-link" data-page="20">Cloud Computing</a>
+        <a href="#p21" class="side-link" data-page="21">Servicios</a>
+        <a href="#p22" class="side-link" data-page="22">Rendimiento</a>
+        <a href="#p23" class="side-link" data-page="23">Integración</a>
+        <a href="#p24" class="side-link" data-page="24">Configuración</a>
+        <a href="#p25" class="side-link" data-page="25">Documentación</a>
+        <a href="#p26" class="side-link" data-page="26">Formación</a>
+        <a href="#p27" class="side-link" data-page="27">Mentorías</a>
+        <a href="#p28" class="side-link" data-page="28">Comunicación</a>
+        <a href="#p29" class="side-link" data-page="29">Herramientas</a>
+        <a href="#p30" class="side-link" data-page="30">Innovación</a>
+        <a href="#p31" class="side-link" data-page="31">Automatización</a>
+        <a href="#p32" class="side-link" data-page="32">Monitoreo</a>
+        <a href="#p33" class="side-link" data-page="33">Soporte TI</a>
+        <a href="#p34" class="side-link" data-page="34">Gestión de Activos</a>
+        <a href="#p35" class="side-link" data-page="35">Auditorías</a>
+        <a href="#p36" class="side-link" data-page="36">Resolución</a>
+        <a href="#p37" class="side-link" data-page="37">Planificación</a>
+        <a href="#p38" class="side-link" data-page="38">Control de Calidad</a>
+        <a href="#p39" class="side-link" data-page="39">Trabajo Colaborativo</a>
+        <a href="#p40" class="side-link" data-page="40">Crecimiento</a>
+        <a href="#p41" class="side-link" data-page="41">Iniciativa</a>
+        <a href="#p42" class="side-link" data-page="42">Liderazgo</a>
+        <a href="#p43" class="side-link" data-page="43">Resolución Avanzada</a>
+        <a href="#p44" class="side-link" data-page="44">Eficiencia</a>
+        <a href="#p45" class="side-link" data-page="45">Calidad</a>
+        <a href="#p46" class="side-link" data-page="46">Procesos</a>
+        <a href="#p47" class="side-link" data-page="47">Adaptabilidad</a>
+        <a href="#p48" class="side-link" data-page="48">Colaboración</a>
+        <a href="#p49" class="side-link" data-page="49">Metas</a>
+        <a href="#p50" class="side-link" data-page="50">Visión</a>
+      </nav>
+
+      <div class="sidebar-group">
+        <p class="group-label">CONTACTO</p>
+        <span class="info-chip">📍 Huánuco, Perú</span>
+        <span class="info-chip">📧 edvincapchaosorio@gmail.com</span>
+        <span class="info-chip">📱 +51 971 992 266</span>
+        <a href="https://github.com/edvincapchaosorio-design" target="_blank" class="info-chip link">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          github.com/edvincapchaosorio-design
+        </a>
+        <a href="https://instagram.com/edvin_capcha" target="_blank" class="info-chip link">
+          📸 @edvin_capcha
+        </a>
+      </div>
+
+      <div class="sidebar-group">
+        <p class="group-label">CORE STACK</p>
+        <span class="tech-tag">Linux / Ubuntu Server</span>
+        <span class="tech-tag">Docker &amp; Compose</span>
+        <span class="tech-tag">Python / Java</span>
+        <span class="tech-tag">HTML · CSS · JS</span>
+        <span class="tech-tag">MySQL / PostgreSQL</span>
+        <span class="tech-tag">Bash Scripting</span>
+        <span class="tech-tag">Nginx / Apache</span>
+        <span class="tech-tag">Git / GitHub</span>
+      </div>
+
+      <div class="sidebar-group">
+        <p class="group-label">NIVEL DE HABILIDADES</p>
+        <div class="skill-bars">
+          <div class="skill-row"><span>Linux</span><div class="bar"><div class="bar-fill" style="width:85%"></div></div><span class="bar-pct">85%</span></div>
+          <div class="skill-row"><span>Docker</span><div class="bar"><div class="bar-fill" style="width:78%"></div></div><span class="bar-pct">78%</span></div>
+          <div class="skill-row"><span>HTML/CSS/JS</span><div class="bar"><div class="bar-fill" style="width:82%"></div></div><span class="bar-pct">82%</span></div>
+          <div class="skill-row"><span>Python</span><div class="bar"><div class="bar-fill" style="width:72%"></div></div><span class="bar-pct">72%</span></div>
+          <div class="skill-row"><span>MySQL</span><div class="bar"><div class="bar-fill" style="width:74%"></div></div><span class="bar-pct">74%</span></div>
+        </div>
+      </div>
+
+      <div class="sidebar-group">
+        <p class="group-label">DOCENTE EVALUADOR</p>
+        <div class="evaluator-card">
+          <span class="eval-icon">🎓</span>
+          <span class="eval-name">Ing. Alexander<br>Pasquel Cajas</span>
+        </div>
+      </div>
+    </aside>
+
+    <main id="mainContent">
+
+      <!-- ══════════ P01: PERFIL HERO ══════════ -->
+      <section class="page" id="p01" data-page="01">
+        <div class="page-header">
+          <span class="page-num">01</span>
+          <h2>Perfil Profesional</h2>
+        </div>
+        <div class="page-body">
+
+          <div class="hero-card">
+            <div class="hero-avatar-lg">
+              <img src="logo.webp" alt="Edvin Capcha Osorio" class="hero-photo">
+            </div>
+            <div class="hero-info">
+              <h1 class="hero-name">Capcha Osorio<br><span>Edvin Alejandro</span></h1>
+              <p class="hero-title">Estudiante de Ingeniería en Sistemas · UNHEVAL</p>
+              <p class="hero-location">📍 Huánuco, Perú · 3er Año · 6to Semestre</p>
+              <div class="hero-badges">
+                <span class="hbadge green">● Disponible para prácticas</span>
+                <span class="hbadge blue">● Docker & Linux</span>
+                <span class="hbadge purple">● Desarrollo Web</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bio-block">
+            <p class="bio-text">
+              Soy estudiante de tercer año de <strong>Ingeniería en Sistemas</strong> con un enfoque claro: construir cosas que funcionen de verdad. Me apasiona el mundo del software desde el servidor hasta la interfaz de usuario, pasando por las redes y la automatización. Aprendo rápido, trabajo en equipo y me tomo en serio cada proyecto, sea académico o personal.
+            </p>
+            <p class="bio-text">
+              Mi filosofía es simple: <em>"Si algo se puede automatizar, hay que automatizarlo. Si algo se puede documentar, hay que documentarlo."</em> Busco una primera oportunidad profesional donde pueda aportar valor real mientras sigo creciendo.
+            </p>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-n">3°</span>
+              <span class="stat-l">Año de carrera</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">15.8</span>
+              <span class="stat-l">Promedio / 20</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">10+</span>
+              <span class="stat-l">Proyectos</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">12+</span>
+              <span class="stat-l">Certificaciones</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">2024</span>
+              <span class="stat-l">Hackathon 2do lugar</span>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <a href="mailto:edvincapchaosorio@gmail.com" class="contact-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+              edvincapchaosorio@gmail.com
+            </a>
+            <a href="https://github.com/edvincapchaosorio-design" target="_blank" class="contact-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              github.com/edvincapchaosorio-design
+            </a>
+            <a href="https://instagram.com/edvin_capcha" target="_blank" class="contact-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              @edvin_capcha
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P02: SOBRE MÍ ══════════ -->
+      <section class="page" id="p02" data-page="02">
+        <div class="page-header">
+          <span class="page-num">02</span>
+          <h2>Sobre Mí</h2>
+        </div>
+        <div class="page-body">
+
+          <div class="about-grid">
+            <div class="about-main">
+              <h3 class="sub-title">¿Quién soy?</h3>
+              <p>Soy Edvin, tengo 22 años y vivo en Huánuco, Perú. Estoy en el tercer año de Ingeniería en Sistemas en la <strong>UNHEVAL</strong>. Desde pequeño me llamó la atención cómo las computadoras hacen cosas que parecen magia, y decidí aprender cómo funciona esa "magia" por dentro.</p>
+              <p style="margin-top:1rem;">Hoy me dedico a aprender tecnologías que me permitan construir cosas útiles: servidores, aplicaciones web, scripts de automatización y sistemas que resuelven problemas reales. Me considero alguien detallista, curioso y con mucha iniciativa propia.</p>
+
+              <h3 class="sub-title" style="margin-top:1.5rem;">¿Qué me diferencia?</h3>
+              <ul class="about-list">
+                <li>🚀 Aprendo rápido y de manera autodidacta — la mayoría de lo que sé lo aprendí practicando por mi cuenta.</li>
+                <li>🧩 Pienso de manera lógica y estructurada ante los problemas, buscando siempre la solución más eficiente.</li>
+                <li>📝 Documento todo lo que hago: código comentado, READMEs claros, commits descriptivos.</li>
+                <li>🤝 Me adapto bien a equipos. He trabajado en proyectos académicos grupales y sé escuchar y comunicar ideas técnicas.</li>
+                <li>🔒 Pienso en seguridad desde el diseño: no añado seguridad al final, la construyo desde el principio.</li>
+                <li>⚙️ Soy de automatizar lo repetible — si algo se hace más de dos veces, escribo un script.</li>
+              </ul>
+            </div>
+
+            <div class="about-side">
+              <div class="data-card">
+                <p class="dc-label">DATOS PERSONALES</p>
+                <div class="dc-row"><span>Nombre</span><span>Edvin Alejandro Capcha Osorio</span></div>
+                <div class="dc-row"><span>Edad</span><span>22 años</span></div>
+                <div class="dc-row"><span>Ubicación</span><span>Huánuco, Perú</span></div>
+                <div class="dc-row"><span>Universidad</span><span>UNHEVAL</span></div>
+                <div class="dc-row"><span>Semestre</span><span>6to (2025-I)</span></div>
+                <div class="dc-row"><span>Promedio</span><span>15.8 / 20</span></div>
+                <div class="dc-row"><span>Disponibilidad</span><span>Inmediata</span></div>
+                <div class="dc-row"><span>Modalidad</span><span>Presencial / Remoto</span></div>
+              </div>
+
+              <div class="personality-card">
+                <p class="dc-label">PERSONALIDAD</p>
+                <div class="trait-list">
+                  <span class="trait">Curioso</span>
+                  <span class="trait">Proactivo</span>
+                  <span class="trait">Detallista</span>
+                  <span class="trait">Analítico</span>
+                  <span class="trait">Autodidacta</span>
+                  <span class="trait">Perseverante</span>
+                  <span class="trait">Colaborativo</span>
+                  <span class="trait">Organizado</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quote-terminal">
+            <div class="qt-header">
+              <span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span>
+              <span class="qt-label">edvin@unheval ~ $</span>
+            </div>
+            <div class="qt-body">
+              <span class="t-cmd">$ cat filosofia.txt</span>
+              <span class="t-out t-green">"Documenta todo. Automatiza lo repetible. Aprende de cada error."</span>
+              <span class="t-cmd">$ cat objetivo.txt</span>
+              <span class="t-out t-green">"Encontrar mi primera oportunidad profesional en TI y aportar valor real desde el día uno."</span>
+            </div>
+          </div>
+
+          <div class="interests-row">
+            <p class="dc-label" style="margin-bottom:.75rem;">MIS INTERESES</p>
+            <div class="interest-chips">
+              <span class="int-chip">🐧 Linux</span>
+              <span class="int-chip">🐳 Docker</span>
+              <span class="int-chip">🔐 Seguridad</span>
+              <span class="int-chip">🌐 Redes</span>
+              <span class="int-chip">☁️ Cloud</span>
+              <span class="int-chip">🤖 Automatización</span>
+              <span class="int-chip">🧠 IA</span>
+              <span class="int-chip">🎮 Videojuegos</span>
+              <span class="int-chip">📚 Lectura técnica</span>
+              <span class="int-chip">⛰️ Senderismo</span>
+              <span class="int-chip">🎵 Música</span>
+              <span class="int-chip">📷 Fotografía</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P03: EDUCACIÓN ══════════ -->
+      <section class="page" id="p03" data-page="03">
+        <div class="page-header">
+          <span class="page-num">03</span>
+          <h2>Formación Académica</h2>
+        </div>
+        <div class="page-body">
+
+          <div class="edu-card featured-edu">
+            <div class="edu-header">
+              <div class="edu-icon">🎓</div>
+              <div>
+                <h3>Ingeniería en Sistemas</h3>
+                <p class="edu-inst">Universidad Nacional Hermilio Valdizán — UNHEVAL</p>
+                <p class="edu-meta">📍 Huánuco, Perú · 2022 – Presente</p>
+              </div>
+              <div class="edu-badge-box">
+                <span class="edu-badge green">EN CURSO</span>
+                <span class="edu-badge blue">6to Semestre</span>
+                <span class="edu-badge yellow">15.8 / 20</span>
+              </div>
+            </div>
+            <p class="edu-desc">Carrera centrada en el diseño, análisis e implementación de sistemas informáticos, redes y soluciones de software para empresas y organizaciones. Combina programación, bases de datos, redes, seguridad y gestión de proyectos TI.</p>
+            <div class="edu-courses">
+              <p class="dc-label" style="margin-bottom:.5rem;">CURSOS DESTACADOS</p>
+              <div class="course-grid">
+                <span class="c-chip">Algoritmos y ED</span>
+                <span class="c-chip">Redes I y II</span>
+                <span class="c-chip accent">Administración de Servidores</span>
+                <span class="c-chip">Base de Datos</span>
+                <span class="c-chip">Sistemas Operativos</span>
+                <span class="c-chip accent">Docker &amp; Linux</span>
+                <span class="c-chip">Ingeniería de Software</span>
+                <span class="c-chip">Seguridad Informática</span>
+                <span class="c-chip">POO (Java/Python)</span>
+                <span class="c-chip">Matemática Discreta</span>
+                <span class="c-chip">Programación Web</span>
+                <span class="c-chip">Arquitectura de PC</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-header">
+              <div class="edu-icon">🏫</div>
+              <div>
+                <h3>Administración de Servidores y Redes</h3>
+                <p class="edu-inst">Curso intensivo · Ing. Alexander Pasquel Cajas · UNHEVAL</p>
+                <p class="edu-meta">2024 – 2025 · 120 horas académicas</p>
+              </div>
+              <div class="edu-badge-box">
+                <span class="edu-badge green">COMPLETADO</span>
+                <span class="edu-badge yellow">18 / 20</span>
+              </div>
+            </div>
+            <p class="edu-desc">Módulo avanzado de administración de infraestructura TI real. Trabajo práctico con servidores Linux Ubuntu, servicios de red (DNS, DHCP, VPN), contenedores Docker y seguridad perimetral. Mi materia favorita del semestre.</p>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-header">
+              <div class="edu-icon">🏫</div>
+              <div>
+                <h3>Educación Secundaria</h3>
+                <p class="edu-inst">I.E. Leoncio Prado · Huánuco, Perú</p>
+                <p class="edu-meta">2016 – 2021</p>
+              </div>
+              <div class="edu-badge-box">
+                <span class="edu-badge green">COMPLETADO</span>
+                <span class="edu-badge yellow">17.2 / 20</span>
+              </div>
+            </div>
+            <p class="edu-desc">Bachillerato con orientación en ciencias. Tercer superior durante todos los años. Coordinador del club de tecnología escolar. Participante en olimpiadas de matemática regional 2019–2020.</p>
+          </div>
+
+          <div class="trayectoria-timeline">
+            <p class="dc-label" style="margin-bottom:1rem;">MI TRAYECTORIA RESUMIDA</p>
+            <div class="tl-mini-list">
+              <div class="tl-mini"><span class="tl-year">2022</span><span class="tl-ev">Ingreso a Ingeniería en Sistemas — UNHEVAL</span></div>
+              <div class="tl-mini"><span class="tl-year">2022</span><span class="tl-ev">Primer proyecto personal: Juego RPG en C++</span></div>
+              <div class="tl-mini"><span class="tl-year">2022</span><span class="tl-ev">Olimpiada Nacional de Informática — Top 15 Huánuco</span></div>
+              <div class="tl-mini"><span class="tl-year">2023</span><span class="tl-ev">Monitor de laboratorio y tutor voluntario de Python</span></div>
+              <div class="tl-mini"><span class="tl-year">2023</span><span class="tl-ev">Mejor proyecto — Feria de Ciencias UNHEVAL</span></div>
+              <div class="tl-mini"><span class="tl-year">2024</span><span class="tl-ev">Monitor académico — Algoritmos y Estructuras de Datos</span></div>
+              <div class="tl-mini"><span class="tl-year">2024</span><span class="tl-ev">2do lugar — Hackathon Regional TecHuánuco</span></div>
+              <div class="tl-mini"><span class="tl-year">2024</span><span class="tl-ev">Certificaciones Docker, Python, Linux, Machine Learning</span></div>
+              <div class="tl-mini"><span class="tl-year">2025</span><span class="tl-ev">Prácticas académicas — Administración de servidores UNHEVAL</span></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P04: HABILIDADES ══════════ -->
+      <section class="page" id="p04" data-page="04">
+        <div class="page-header">
+          <span class="page-num">04</span>
+          <h2>Habilidades Técnicas</h2>
+        </div>
+        <div class="page-body">
+
+          <div class="skills-top-grid">
+            <div class="skill-category-card">
+              <h4>💻 Lenguajes de Programación</h4>
+              <div class="skills-list-bars">
+                <div class="slb-item"><span>Python</span><div class="slb-bar"><div class="slb-fill" style="width:75%"></div></div><span>75%</span></div>
+                <div class="slb-item"><span>JavaScript</span><div class="slb-bar"><div class="slb-fill" style="width:68%"></div></div><span>68%</span></div>
+                <div class="slb-item"><span>Java</span><div class="slb-bar"><div class="slb-fill" style="width:65%"></div></div><span>65%</span></div>
+                <div class="slb-item"><span>C++</span><div class="slb-bar"><div class="slb-fill" style="width:58%"></div></div><span>58%</span></div>
+                <div class="slb-item"><span>PHP</span><div class="slb-bar"><div class="slb-fill" style="width:55%"></div></div><span>55%</span></div>
+                <div class="slb-item"><span>SQL</span><div class="slb-bar"><div class="slb-fill" style="width:74%"></div></div><span>74%</span></div>
+                <div class="slb-item"><span>Bash</span><div class="slb-bar"><div class="slb-fill" style="width:70%"></div></div><span>70%</span></div>
+              </div>
+            </div>
+
+            <div class="skill-category-card">
+              <h4>🖥️ Sistemas Operativos &amp; Servidores</h4>
+              <div class="skills-list-bars">
+                <div class="slb-item"><span>Ubuntu / Debian</span><div class="slb-bar"><div class="slb-fill" style="width:85%"></div></div><span>85%</span></div>
+                <div class="slb-item"><span>Docker Engine</span><div class="slb-bar"><div class="slb-fill" style="width:78%"></div></div><span>78%</span></div>
+                <div class="slb-item"><span>Nginx / Apache</span><div class="slb-bar"><div class="slb-fill" style="width:72%"></div></div><span>72%</span></div>
+                <div class="slb-item"><span>SSH / OpenSSL</span><div class="slb-bar"><div class="slb-fill" style="width:75%"></div></div><span>75%</span></div>
+                <div class="slb-item"><span>VirtualBox / VMware</span><div class="slb-bar"><div class="slb-fill" style="width:68%"></div></div><span>68%</span></div>
+                <div class="slb-item"><span>Cron / Systemd</span><div class="slb-bar"><div class="slb-fill" style="width:70%"></div></div><span>70%</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-bottom-grid">
+            <div class="pill-skill-card">
+              <h4>🗄️ Bases de Datos</h4>
+              <div class="pill-list">
+                <span class="pill">MySQL</span><span class="pill">PostgreSQL</span>
+                <span class="pill">SQLite</span><span class="pill">MongoDB</span>
+                <span class="pill">Redis</span><span class="pill">Firebase</span>
+              </div>
+            </div>
+            <div class="pill-skill-card">
+              <h4>🌐 Web Frontend</h4>
+              <div class="pill-list">
+                <span class="pill">HTML5</span><span class="pill">CSS3</span>
+                <span class="pill">JavaScript</span><span class="pill">Bootstrap</span>
+                <span class="pill">React (básico)</span>
+              </div>
+            </div>
+            <div class="pill-skill-card">
+              <h4>🔧 Herramientas Dev</h4>
+              <div class="pill-list">
+                <span class="pill">Git &amp; GitHub</span><span class="pill">VS Code</span>
+                <span class="pill">Postman</span><span class="pill">Figma</span>
+                <span class="pill">IntelliJ</span><span class="pill">Vim</span>
+              </div>
+            </div>
+            <div class="pill-skill-card">
+              <h4>🔐 Redes &amp; Seguridad</h4>
+              <div class="pill-list">
+                <span class="pill">TCP/IP</span><span class="pill">DNS</span>
+                <span class="pill">DHCP</span><span class="pill">VPN</span>
+                <span class="pill">UFW</span><span class="pill">Fail2ban</span>
+                <span class="pill">OSPF (Cisco)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="soft-skills-section">
+            <p class="dc-label" style="margin-bottom:.75rem;">HABILIDADES BLANDAS</p>
+            <div class="soft-grid">
+              <div class="soft-card"><span class="soft-icon">🧩</span><p class="soft-name">Resolución de problemas</p></div>
+              <div class="soft-card"><span class="soft-icon">🤝</span><p class="soft-name">Trabajo en equipo</p></div>
+              <div class="soft-card"><span class="soft-icon">⏱️</span><p class="soft-name">Gestión del tiempo</p></div>
+              <div class="soft-card"><span class="soft-icon">📢</span><p class="soft-name">Comunicación técnica</p></div>
+              <div class="soft-card"><span class="soft-icon">📖</span><p class="soft-name">Aprendizaje autónomo</p></div>
+              <div class="soft-card"><span class="soft-icon">🎯</span><p class="soft-name">Atención al detalle</p></div>
+              <div class="soft-card"><span class="soft-icon">💡</span><p class="soft-name">Pensamiento creativo</p></div>
+              <div class="soft-card"><span class="soft-icon">🔄</span><p class="soft-name">Adaptabilidad</p></div>
+            </div>
+          </div>
+
+          <div class="metodologias-row">
+            <p class="dc-label" style="margin-bottom:.75rem;">METODOLOGÍAS QUE APLICO</p>
+            <div class="meto-chips">
+              <span class="meto-chip">⚡ Scrum</span>
+              <span class="meto-chip">📋 Kanban</span>
+              <span class="meto-chip">🔀 GitFlow</span>
+              <span class="meto-chip">🧪 TDD básico</span>
+              <span class="meto-chip">🚀 DevOps</span>
+              <span class="meto-chip">🏗️ MVC</span>
+              <span class="meto-chip">📝 Documentación técnica</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P05: PROYECTOS ══════════ -->
+      <section class="page" id="p05" data-page="05">
+        <div class="page-header">
+          <span class="page-num">05</span>
+          <h2>Mis Proyectos</h2>
+        </div>
+        <div class="page-body">
+
+          <p class="section-intro-text">Estos son proyectos reales que he construido — algunos académicos, algunos personales, todos con código versionado en GitHub y desplegados o probados en entornos reales.</p>
+
+          <div class="projects-grid">
+
+            <div class="proj-card featured">
+              <div class="proj-top">
+                <span class="proj-icon">🐳</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>CV Interactivo en Docker</h3>
+              <p>Este mismo CV empaquetado en un contenedor Docker con Nginx Alpine. Build multi-stage para imagen mínima. Se levanta con un solo <code>docker-compose up</code>.</p>
+              <div class="proj-tech"><span>Docker</span><span>Nginx</span><span>HTML/CSS/JS</span></div>
+              <a href="https://github.com/edvin-capcha/cv" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🏛️</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Sistema de Gestión Académica</h3>
+              <p>Plataforma web para administración universitaria: matrícula, notas, asistencia y reportes PDF. Backend PHP/Laravel, MySQL, Bootstrap.</p>
+              <div class="proj-tech"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span></div>
+              <a href="https://github.com/edvin-capcha/gestion-academica" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🔒</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Script de Hardening Linux</h3>
+              <p>Script Bash que automatiza el endurecimiento de Ubuntu Server: SSH solo por llave, UFW configurado, Fail2ban y desactivación de servicios innecesarios.</p>
+              <div class="proj-tech"><span>Bash</span><span>UFW</span><span>Fail2ban</span></div>
+              <a href="https://github.com/edvin-capcha/linux-hardening" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">📊</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Monitor de Recursos del Servidor</h3>
+              <p>Dashboard web en tiempo real que muestra CPU, RAM, disco y procesos. Backend Python/Flask + psutil. Frontend con Chart.js actualizado por WebSocket.</p>
+              <div class="proj-tech"><span>Python</span><span>Flask</span><span>WebSocket</span><span>Chart.js</span></div>
+              <a href="https://github.com/edvin-capcha/sys-monitor" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🤖</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Toolkit de Scripts Bash</h3>
+              <p>Colección de scripts para administración de servidores: backups automáticos con rsync, creación masiva de usuarios desde CSV, rotación de logs y alertas por correo.</p>
+              <div class="proj-tech"><span>Bash</span><span>Cron</span><span>rsync</span></div>
+              <a href="https://github.com/edvin-capcha/bash-toolkit" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🐍</span>
+                <span class="proj-status wip">En progreso</span>
+              </div>
+              <h3>API REST de Inventarios</h3>
+              <p>API RESTful para gestión de inventarios de pequeños negocios. FastAPI + PostgreSQL + JWT. Documentada con Swagger UI y contenerizada con Docker.</p>
+              <div class="proj-tech"><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span></div>
+              <a href="https://github.com/edvin-capcha/fastapi-inventario" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🎮</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Juego RPG en Consola (C++)</h3>
+              <p>Videojuego de texto estilo RPG desarrollado en C++. Combate por turnos, árbol de habilidades, inventario, mapa con eventos aleatorios y guardado en JSON.</p>
+              <div class="proj-tech"><span>C++</span><span>STL</span><span>JSON</span></div>
+              <a href="https://github.com/edvin-capcha/rpg-consola" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">☁️</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Stack LAMP con Docker Compose</h3>
+              <p>Entorno LAMP completo (Linux + Apache + MySQL + PHP) orquestado con Docker Compose. Incluye phpMyAdmin, redes bridge aisladas y volúmenes persistentes.</p>
+              <div class="proj-tech"><span>Docker Compose</span><span>Apache</span><span>MySQL</span><span>PHP</span></div>
+              <a href="https://github.com/edvin-capcha/lamp-docker" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🌐</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Portal Web Institucional</h3>
+              <p>Sitio web para municipalidad distrital con CMS propio (PHP/MySQL), galería multimedia, formulario de contacto con CAPTCHA y diseño 100% responsive.</p>
+              <div class="proj-tech"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+              <a href="https://github.com/edvin-capcha/portal-municipal" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🛡️</span>
+                <span class="proj-status wip">En progreso</span>
+              </div>
+              <h3>Honeypot con Cowrie</h3>
+              <p>Honeypot SSH/Telnet desplegado en Docker con Cowrie para captura y análisis de intentos de intrusión. Logs visualizados con Kibana.</p>
+              <div class="proj-tech"><span>Docker</span><span>Cowrie</span><span>Elasticsearch</span></div>
+              <a href="https://github.com/edvin-capcha/honeypot" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">💬</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Chatbot de Atención (Python)</h3>
+              <p>Asistente virtual con procesamiento básico de lenguaje natural (NLTK) para responder consultas frecuentes. Base de conocimiento configurable en JSON.</p>
+              <div class="proj-tech"><span>Python</span><span>Flask</span><span>NLTK</span></div>
+              <a href="https://github.com/edvin-capcha/chatbot" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">📡</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>VPN con WireGuard</h3>
+              <p>Servidor VPN seguro con WireGuard en Ubuntu Server. Acceso remoto cifrado a red local con generación automatizada de claves y configuraciones de clientes.</p>
+              <div class="proj-tech"><span>WireGuard</span><span>Bash</span><span>Ubuntu</span></div>
+              <a href="https://github.com/edvin-capcha/wireguard-vpn" target="_blank" class="proj-link">Ver en GitHub →</a>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P06: LOGROS ══════════ -->
+      <section class="page" id="p06" data-page="06">
+        <div class="page-header">
+          <span class="page-num">06</span>
+          <h2>Logros y Reconocimientos</h2>
+        </div>
+        <div class="page-body">
+
+          <div class="logros-featured-grid">
+            <div class="logro-big">
+              <span class="logro-big-icon">🏆</span>
+              <div>
+                <p class="logro-tag">HACKATHON · 2024</p>
+                <h3>2do Lugar — Hackathon Regional TecHuánuco 2024</h3>
+                <p>Sistema de alertas tempranas para desastres naturales usando IoT y análisis de datos en tiempo real. Equipo de 4 personas, 24 horas de desarrollo sin parar. Reconocido por el Gobierno Regional de Huánuco.</p>
+              </div>
+            </div>
+            <div class="logro-big">
+              <span class="logro-big-icon">🥇</span>
+              <div>
+                <p class="logro-tag">INVESTIGACIÓN · 2023</p>
+                <h3>Mejor Proyecto — Feria de Ciencias UNHEVAL 2023</h3>
+                <p>App de monitoreo de calidad del aire en zonas urbanas de Huánuco usando sensores MQ-135 + ESP32 con visualización web en tiempo real. Reconocido por la Facultad de Ingeniería.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="logros-list">
+            <div class="logro-item">
+              <span class="li-icon">⭐</span>
+              <div>
+                <h4>Reconocimiento Académico — Rendimiento Sobresaliente 2023-II</h4>
+                <p>Promedio más alto del semestre: 18.2/20. Reconocimiento firmado por el Decano de la Facultad de Ingeniería.</p>
+                <span class="li-year">2023</span>
+              </div>
+            </div>
+            <div class="logro-item">
+              <span class="li-icon">🥈</span>
+              <div>
+                <h4>Top 15 — Olimpiada Nacional de Informática 2022</h4>
+                <p>Representante de Huánuco. Problemas de algoritmia, estructuras de datos y programación competitiva.</p>
+                <span class="li-year">2022</span>
+              </div>
+            </div>
+            <div class="logro-item">
+              <span class="li-icon">🎖️</span>
+              <div>
+                <h4>Seleccionado como Monitor Académico por Mérito</h4>
+                <p>Elegido entre 180 estudiantes del semestre para ser monitor de Algoritmos y Estructuras de Datos por rendimiento académico destacado.</p>
+                <span class="li-year">2024</span>
+              </div>
+            </div>
+            <div class="logro-item">
+              <span class="li-icon">💡</span>
+              <div>
+                <h4>Proyecto Destacado — Administración de Servidores</h4>
+                <p>El proyecto final del curso (infraestructura Docker multi-servicio con monitoreo automático) fue señalado por el Ing. Pasquel como caso de estudio para las siguientes generaciones.</p>
+                <span class="li-year">2024</span>
+              </div>
+            </div>
+            <div class="logro-item">
+              <span class="li-icon">🏫</span>
+              <div>
+                <h4>Tercio Superior — Educación Secundaria (todos los años)</h4>
+                <p>Promedio general de 17.2/20 durante toda la secundaria. Distinción académica en Matemática, Física y Computación.</p>
+                <span class="li-year">2016-2021</span>
+              </div>
+            </div>
+            <div class="logro-item">
+              <span class="li-icon">🤝</span>
+              <div>
+                <h4>Coordinador del Club de Tecnología Escolar</h4>
+                <p>Lideré el club de tecnología y robótica durante el último año de secundaria, organizando ferias y actividades para compañeros.</p>
+                <span class="li-year">2021</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-section">
+            <p class="dc-label" style="margin-bottom:1rem;">EXPERIENCIA Y VOLUNTARIADO</p>
+            <div class="exp-grid">
+              <div class="exp-card">
+                <div class="exp-top">
+                  <h4>Monitor Académico — Algoritmos y ED</h4>
+                  <span class="exp-period">2024</span>
+                </div>
+                <p class="exp-org">UNHEVAL · Facultad de Ingeniería</p>
+                <p>Apoyo académico a 15–20 estudiantes de ciclos inferiores dos veces por semana. Explicación de estructuras de datos, algoritmos de ordenamiento y complejidad computacional.</p>
+              </div>
+              <div class="exp-card">
+                <div class="exp-top">
+                  <h4>Tutor de Programación (Voluntario)</h4>
+                  <span class="exp-period">2023 – Presente</span>
+                </div>
+                <p class="exp-org">Centro Comunitario Tech Huánuco</p>
+                <p>Enseño programación básica en Python a jóvenes de 14–18 años de bajos recursos. Grupos de 8–12 estudiantes, dos sesiones semanales sin costo.</p>
+              </div>
+              <div class="exp-card">
+                <div class="exp-top">
+                  <h4>Desarrollador Web Voluntario</h4>
+                  <span class="exp-period">2024</span>
+                </div>
+                <p class="exp-org">ONG EduPeru · Remoto</p>
+                <p>Diseñé y desarrollé el sitio web institucional completo: HTML/CSS/JS, PHP, MySQL, despliegue en VPS con Nginx y certificado Let's Encrypt. 100% voluntario.</p>
+              </div>
+              <div class="exp-card">
+                <div class="exp-top">
+                  <h4>Soporte Técnico Comunitario</h4>
+                  <span class="exp-period">2023 – 2024</span>
+                </div>
+                <p class="exp-org">Barrio Aparicio Pomares · Huánuco</p>
+                <p>Mantenimiento y reparación gratuita de equipos para familias de bajos recursos y pequeños negocios. Más de 40 equipos atendidos sin costo.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P07: CERTIFICACIONES ══════════ -->
+      <section class="page" id="p07" data-page="07">
+        <div class="page-header">
+          <span class="page-num">07</span>
+          <h2>Certificaciones y Cursos</h2>
+        </div>
+        <div class="page-body">
+
+          <p class="section-intro-text">Formación complementaria que tomé por cuenta propia, fuera del pensum universitario, porque me interesaban los temas y quería profundizar en ellos.</p>
+
+          <div class="certs-grid">
+            <div class="cert-card-new highlight">
+              <span class="cert-icon-n">🐳</span>
+              <div class="cert-info">
+                <h4>Docker para principiantes a avanzado</h4>
+                <p class="cert-issuer">Udemy · Mumshad Mannambeth</p>
+                <p class="cert-id">ID: UC-dc84-2024 · 2024</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new highlight">
+              <span class="cert-icon-n">🐧</span>
+              <div class="cert-info">
+                <h4>Introducción a Linux — LFS101x</h4>
+                <p class="cert-issuer">The Linux Foundation · edX</p>
+                <p class="cert-id">ID: LFS101-2024-HN44 · 2024</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">🐍</span>
+              <div class="cert-info">
+                <h4>Python for Everybody</h4>
+                <p class="cert-issuer">Coursera · University of Michigan</p>
+                <p class="cert-id">ID: CERT-PY-2024-8821 · 2024</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">🔀</span>
+              <div class="cert-info">
+                <h4>Git y GitHub Esencial</h4>
+                <p class="cert-issuer">GitHub Skills · Microsoft</p>
+                <p class="cert-id">ID: GH-SKILLS-2023-771 · 2023</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">🌐</span>
+              <div class="cert-info">
+                <h4>Desarrollo Web Responsivo</h4>
+                <p class="cert-issuer">freeCodeCamp · 300 horas</p>
+                <p class="cert-id">ID: FCC-RWD-2023-5509 · 2023</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">📡</span>
+              <div class="cert-info">
+                <h4>Fundamentos de Redes — CCNA 1</h4>
+                <p class="cert-issuer">Cisco Networking Academy</p>
+                <p class="cert-id">ID: CISCO-NET-2023-6612 · 2023</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">🔐</span>
+              <div class="cert-info">
+                <h4>Introducción a la Ciberseguridad</h4>
+                <p class="cert-issuer">Cisco Networking Academy</p>
+                <p class="cert-id">ID: CISCO-SEC-2023-9901 · 2023</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">🗄️</span>
+              <div class="cert-info">
+                <h4>Fundamentos de SQL</h4>
+                <p class="cert-issuer">Oracle Academy</p>
+                <p class="cert-id">ID: ORA-SQL-2023-4412 · 2023</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">🤖</span>
+              <div class="cert-info">
+                <h4>Machine Learning con Python</h4>
+                <p class="cert-issuer">Google Activate</p>
+                <p class="cert-id">ID: GGL-ML-2024-2278 · 2024</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">🇺🇸</span>
+              <div class="cert-info">
+                <h4>Inglés Técnico B1 — Cambridge Prep</h4>
+                <p class="cert-issuer">Instituto de Idiomas UNHEVAL</p>
+                <p class="cert-id">ID: UNHEVAL-ENG-2024-1104 · 2024</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">⚙️</span>
+              <div class="cert-info">
+                <h4>Linux Administration Bootcamp</h4>
+                <p class="cert-issuer">Udemy · Jason Cannon</p>
+                <p class="cert-id">ID: UC-linux-2024-892 · 2024</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+            <div class="cert-card-new">
+              <span class="cert-icon-n">☁️</span>
+              <div class="cert-info">
+                <h4>Cloud Computing Foundations</h4>
+                <p class="cert-issuer">Duke University · Coursera</p>
+                <p class="cert-id">ID: DU-CLOUD-2024-334 · 2024</p>
+              </div>
+              <span class="cert-check">✓</span>
+            </div>
+          </div>
+
+          <div class="talleres-section">
+            <p class="dc-label" style="margin-bottom:.75rem;">TALLERES Y WORKSHOPS</p>
+            <div class="taller-list">
+              <div class="taller-item"><span class="tl-dot-mini"></span><div><h5>Seguridad Ofensiva Básica</h5><p>UNHEVAL · Semana de Ingeniería 2024 · Nmap, Metasploit, Wireshark en entorno controlado.</p></div></div>
+              <div class="taller-item"><span class="tl-dot-mini"></span><div><h5>CI/CD con GitHub Actions</h5><p>Online · FreeCodeCamp Community · Pipelines de build, test y deploy automatizados.</p></div></div>
+              <div class="taller-item"><span class="tl-dot-mini"></span><div><h5>Robótica con Arduino</h5><p>Maker Space Huánuco · Sensores, actuadores y comunicación serial con microcontroladores.</p></div></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P08: VOLUNTARIADO ══════════ -->
+      <section class="page" id="p08" data-page="08">
+        <div class="page-header">
+          <span class="page-num">08</span>
+          <h2>Voluntariado y Comunidad</h2>
+        </div>
+        <div class="page-body">
+
+          <p class="section-intro-text">Creo que compartir el conocimiento es parte de crecer. Aquí lo que hago más allá de las clases.</p>
+
+          <div class="vol-big-grid">
+            <div class="vol-big-card">
+              <div class="vol-big-header">
+                <span class="vol-icon">👨‍🏫</span>
+                <div>
+                  <h3>Tutor de Programación</h3>
+                  <p class="vol-org">Centro Comunitario Tech Huánuco</p>
+                  <span class="vol-period-badge">2023 – Presente</span>
+                </div>
+              </div>
+              <p>Enseño Python y lógica de programación a jóvenes de 14 a 18 años de bajos recursos económicos, dos veces por semana sin costo. Grupos de 8 a 12 estudiantes. El objetivo: prepararlos para postular a carreras de tecnología.</p>
+              <div class="vol-impact">
+                <span class="impact-stat"><strong>30+</strong> estudiantes</span>
+                <span class="impact-stat"><strong>2</strong> años</span>
+                <span class="impact-stat"><strong>Gratuito</strong></span>
+              </div>
+            </div>
+
+            <div class="vol-big-card">
+              <div class="vol-big-header">
+                <span class="vol-icon">⚙️</span>
+                <div>
+                  <h3>Coordinador de Eventos TI</h3>
+                  <p class="vol-org">Asociación Estudiantil de Sistemas — UNHEVAL</p>
+                  <span class="vol-period-badge">2023 – Presente</span>
+                </div>
+              </div>
+              <p>Organizo charlas, talleres técnicos y hackatones dentro de la universidad. En 2024 coordiné 6 eventos con más de 200 asistentes en total, invitando a profesionales de TI de Lima y Huánuco.</p>
+              <div class="vol-impact">
+                <span class="impact-stat"><strong>6</strong> eventos (2024)</span>
+                <span class="impact-stat"><strong>200+</strong> asistentes</span>
+              </div>
+            </div>
+
+            <div class="vol-big-card">
+              <div class="vol-big-header">
+                <span class="vol-icon">💻</span>
+                <div>
+                  <h3>Desarrollador Web Voluntario</h3>
+                  <p class="vol-org">ONG EduPeru · Remoto</p>
+                  <span class="vol-period-badge">2024</span>
+                </div>
+              </div>
+              <p>Construí el sitio web institucional completo de la ONG desde cero: diseño, maquetado, CMS, sistema de donaciones y despliegue en VPS propio con Nginx + Let's Encrypt. Trabajo 100% voluntario y remoto.</p>
+              <div class="vol-impact">
+                <span class="impact-stat"><strong>100%</strong> voluntario</span>
+                <span class="impact-stat"><strong>Remoto</strong></span>
+              </div>
+            </div>
+
+            <div class="vol-big-card">
+              <div class="vol-big-header">
+                <span class="vol-icon">🔧</span>
+                <div>
+                  <h3>Soporte Técnico Comunitario</h3>
+                  <p class="vol-org">Barrio Aparicio Pomares · Huánuco</p>
+                  <span class="vol-period-badge">2023 – 2024</span>
+                </div>
+              </div>
+              <p>Mantenimiento y reparación gratuita de equipos para familias de bajos recursos, personas mayores y pequeños negocios del barrio. Instalación de sistemas operativos, configuración de redes y asesoría básica de seguridad.</p>
+              <div class="vol-impact">
+                <span class="impact-stat"><strong>40+</strong> equipos</span>
+                <span class="impact-stat"><strong>Gratis</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="values-section">
+            <p class="dc-label" style="margin-bottom:.75rem;">LO QUE ME MOTIVA</p>
+            <div class="values-grid">
+              <div class="value-card"><span>🌱</span><p>Democratizar el acceso a la tecnología en regiones como Huánuco</p></div>
+              <div class="value-card"><span>🔓</span><p>Construir herramientas de código abierto que cualquiera pueda usar</p></div>
+              <div class="value-card"><span>📡</span><p>Conectar a personas con oportunidades a través de la tecnología</p></div>
+              <div class="value-card"><span>🎓</span><p>Enseñar lo que aprendo — compartir conocimiento multiplica su valor</p></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P09: IDIOMAS ══════════ -->
+      <section class="page" id="p09" data-page="09">
+        <div class="page-header">
+          <span class="page-num">09</span>
+          <h2>Idiomas</h2>
+        </div>
+        <div class="page-body">
+
+          <div class="lang-big-grid">
+            <div class="lang-big-card">
+              <div class="lang-flag-big">🇵🇪</div>
+              <h3>Español</h3>
+              <span class="lang-level-badge green">Nativo · C2</span>
+              <div class="lang-bar-big"><div class="lang-fill-big" style="width:100%"></div></div>
+              <p>Lengua materna. Comunicación oral y escrita fluida y sin restricciones en entornos técnicos, académicos y sociales.</p>
+            </div>
+            <div class="lang-big-card">
+              <div class="lang-flag-big">🇺🇸</div>
+              <h3>Inglés</h3>
+              <span class="lang-level-badge yellow">A2 – B1</span>
+              <div class="lang-bar-big"><div class="lang-fill-big" style="width:48%" style="background:linear-gradient(90deg,#ffd447,#ff9f00)"></div></div>
+              <p>Nivel básico–intermedio. Leo documentación técnica en inglés sin dificultad. Entiendo tutoriales en YouTube. Escritura básica para README y correos técnicos.</p>
+            </div>
+            <div class="lang-big-card">
+              <div class="lang-flag-big">🏔️</div>
+              <h3>Quechua</h3>
+              <span class="lang-level-badge blue">Básico · A1</span>
+              <div class="lang-bar-big"><div class="lang-fill-big" style="width:22%;background:linear-gradient(90deg,#7b61ff,#a78bfa)"></div></div>
+              <p>Conocimiento básico heredado de mi contexto cultural en Huánuco. Entiendo frases comunes y puedo comunicarme en situaciones simples.</p>
+            </div>
+          </div>
+
+          <div class="eng-detail">
+            <p class="dc-label" style="margin-bottom:.75rem;">DETALLE — INGLÉS TÉCNICO</p>
+            <div class="eng-table">
+              <div class="eng-row"><span class="eng-skill">Documentación técnica</span><div class="eng-bar-wrap"><div class="eng-fill" style="width:75%"></div></div><span class="eng-lvl">B1</span></div>
+              <div class="eng-row"><span class="eng-skill">Escritura de READMEs</span><div class="eng-bar-wrap"><div class="eng-fill" style="width:65%"></div></div><span class="eng-lvl">A2–B1</span></div>
+              <div class="eng-row"><span class="eng-skill">Comprensión oral (videos)</span><div class="eng-bar-wrap"><div class="eng-fill" style="width:50%"></div></div><span class="eng-lvl">A2</span></div>
+              <div class="eng-row"><span class="eng-skill">Expresión oral</span><div class="eng-bar-wrap"><div class="eng-fill" style="width:35%"></div></div><span class="eng-lvl">A2</span></div>
+              <div class="eng-row"><span class="eng-skill">Vocabulario TI</span><div class="eng-bar-wrap"><div class="eng-fill" style="width:80%"></div></div><span class="eng-lvl">B1+</span></div>
+            </div>
+            <p class="eng-note">📝 Actualmente mejorando inglés con Duolingo + contenido técnico en YouTube sin subtítulos.</p>
+          </div>
+
+          <div class="referencias-section">
+            <p class="dc-label" style="margin-bottom:.75rem;">REFERENCIAS ACADÉMICAS</p>
+            <div class="refs-grid">
+              <div class="ref-card-new">
+                <div class="ref-initials">AP</div>
+                <div>
+                  <h4>Ing. Alexander Pasquel Cajas</h4>
+                  <p>Docente — Administración de Servidores</p>
+                  <p class="ref-inst">UNHEVAL · Huánuco</p>
+                </div>
+              </div>
+              <div class="ref-card-new">
+                <div class="ref-initials">RF</div>
+                <div>
+                  <h4>Mg. Roberto Flores Espinoza</h4>
+                  <p>Docente — Ingeniería de Software</p>
+                  <p class="ref-inst">UNHEVAL · Huánuco</p>
+                </div>
+              </div>
+              <div class="ref-card-new">
+                <div class="ref-initials">CQ</div>
+                <div>
+                  <h4>Ing. Carmen Quispe Tarazona</h4>
+                  <p>Jefe de la Escuela de Sistemas</p>
+                  <p class="ref-inst">UNHEVAL · Huánuco</p>
+                </div>
+              </div>
+              <div class="ref-card-new">
+                <div class="ref-initials">MS</div>
+                <div>
+                  <h4>Lic. Marco Sánchez Vidal</h4>
+                  <p>Coordinador TI</p>
+                  <p class="ref-inst">Tech Huánuco</p>
+                </div>
+              </div>
+            </div>
+            <p style="font-size:.78rem;color:#64748b;margin-top:.75rem;font-style:italic;">📌 Datos de contacto de referencias disponibles a solicitud.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P10: CONTACTO ══════════ -->
+      <section class="page" id="p10" data-page="10">
+        <div class="page-header">
+          <span class="page-num">10</span>
+          <h2>Contacto</h2>
+        </div>
+        <div class="page-body">
+
+          <div class="contact-hero">
+            <h3 class="contact-h">¿Tienes una oportunidad o propuesta?</h3>
+            <p>Estoy disponible para prácticas profesionales, proyectos freelance o cualquier colaboración técnica. Respondo rápido.</p>
+          </div>
+
+          <div class="contact-cards-grid">
+            <a href="mailto:edvincapchaosorio@gmail.com" class="contact-card-big">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+              <div><p class="cc-label">EMAIL</p><p class="cc-value">edvincapchaosorio@gmail.com</p></div>
+            </a>
+            <a href="https://github.com/edvincapchaosorio-design" target="_blank" class="contact-card-big">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              <div><p class="cc-label">GITHUB</p><p class="cc-value">github.com/edvincapchaosorio-design</p></div>
+            </a>
+            <a href="https://instagram.com/edvin_capcha" target="_blank" class="contact-card-big">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              <div><p class="cc-label">INSTAGRAM</p><p class="cc-value">@edvin_capcha</p></div>
+            </a>
+            <div class="contact-card-big no-link">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <div><p class="cc-label">UBICACIÓN</p><p class="cc-value">Huánuco, Perú</p></div>
+            </div>
+          </div>
+
+          <div class="disponibility-section">
+            <p class="dc-label" style="margin-bottom:.75rem;">DISPONIBILIDAD</p>
+            <div class="disp-grid">
+              <div class="disp-card active">
+                <span>✅</span>
+                <div><h5>Prácticas Profesionales</h5><p>Disponible inmediatamente. Presencial en Huánuco o remoto.</p></div>
+              </div>
+              <div class="disp-card active">
+                <span>✅</span>
+                <div><h5>Proyectos Freelance</h5><p>Desarrollo web, scripts de automatización, administración de servidores.</p></div>
+              </div>
+              <div class="disp-card active">
+                <span>✅</span>
+                <div><h5>Trabajo Remoto</h5><p>Disponible para equipos 100% remotos. Buen manejo de herramientas colaborativas.</p></div>
+              </div>
+              <div class="disp-card active">
+                <span>✅</span>
+                <div><h5>Colaboración Académica</h5><p>Proyectos de investigación, trabajos colaborativos, tutorías técnicas.</p></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════ P11: EXPERIENCIA TÉCNICA ══════════ -->
+      <section class="page" id="p11" data-page="11">
+        <div class="page-header">
+          <span class="page-num">11</span>
+          <h2>Experiencia Técnica</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Experiencia práctica en administración de sistemas, mantenimiento de infraestructura y soporte técnico en ambientes universitarios y de laboratorio.</p>
+
+          <div class="exp-grid">
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Técnico de Laboratorio de Redes</h4>
+                <span class="exp-period">2023 – 2024</span>
+              </div>
+              <p class="exp-org">Laboratorio de Ingeniería de Sistemas · UNHEVAL</p>
+              <p>Responsable del mantenimiento de equipos de red, servidores Linux y estaciones de trabajo para prácticas. Instalé servicios de DNS y DHCP, configuré VLANs básicas y monitoreé la disponibilidad de la red.</p>
+            </div>
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Soporte IT Académico</h4>
+                <span class="exp-period">2024</span>
+              </div>
+              <p class="exp-org">Coordinación TIC · UNHEVAL</p>
+              <p>Atendí solicitudes de soporte técnico para estudiantes y docentes. Resolví problemas de conectividad, reinstalación de software y configuración de cuentas académicas en plataformas y correo institucional.</p>
+            </div>
+          </div>
+
+          <div class="exp-grid">
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Proyecto de Infraestructura Académica</h4>
+                <span class="exp-period">2024</span>
+              </div>
+              <p class="exp-org">Prácticas de Administración de Servidores</p>
+              <p>Implementé un entorno de pruebas con Ubuntu Server y Docker para los alumnos del curso. Documenté los pasos de instalación y garantié que el entorno fuera reutilizable por otros estudiantes.</p>
+            </div>
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Implementación de CCTV IP</h4>
+                <span class="exp-period">2024</span>
+              </div>
+              <p class="exp-org">Proyecto personal</p>
+              <p>Configuré una red local segura para cámaras IP y registré el servicio con acceso remoto seguro mediante túnel SSH. Aprendí integración de hardware con software de monitoreo en Linux.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P12: ADMINISTRACIÓN DE SERVIDORES ══════════ -->
+      <section class="page" id="p12" data-page="12">
+        <div class="page-header">
+          <span class="page-num">12</span>
+          <h2>Administración de Servidores</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Experiencia práctica con servidores Linux, contenedores Docker y servicios web orientados a producción académica.</p>
+
+          <div class="skills-top-grid">
+            <div class="skill-category-card">
+              <h4>Servicios Administrados</h4>
+              <ul class="about-list">
+                <li>Servidor web Nginx con SSL básico.</li>
+                <li>Servidor de bases de datos MySQL y PostgreSQL.</li>
+                <li>Servidor de archivos Samba para prácticas de laboratorio.</li>
+                <li>Servicios de monitoreo con Zabbix y Netdata.</li>
+              </ul>
+            </div>
+            <div class="skill-category-card">
+              <h4>Entornos y herramientas</h4>
+              <ul class="about-list">
+                <li>Ubuntu Server 22.04.</li>
+                <li>Docker, Docker Compose, Portainer.</li>
+                <li>SSH, UFW, Fail2ban y copias de seguridad automáticas.</li>
+                <li>Automatización de despliegues con scripts Bash.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <div class="proj-card featured">
+              <div class="proj-top">
+                <span class="proj-icon">⚙️</span>
+                <span class="proj-status done">Configurado</span>
+              </div>
+              <h3>Cluster de Servidores Local</h3>
+              <p>Monté y documenté un ambiente de laboratorio con tres máquinas virtuales en Ubuntu para simular red corporativa. Administré usuarios, permisos y servicios críticos.</p>
+              <div class="proj-tech"><span>Linux</span><span>Docker</span><span>Nginx</span></div>
+            </div>
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🔧</span>
+                <span class="proj-status done">Completado</span>
+              </div>
+              <h3>Documentación de Backups</h3>
+              <p>Creé procedimientos para respaldos diarios de bases de datos y configuración de servidores. El documento incluye cron jobs y restauración paso a paso.</p>
+              <div class="proj-tech"><span>Bash</span><span>MySQL</span><span>Shell</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P13: DESARROLLO BACKEND ══════════ -->
+      <section class="page" id="p13" data-page="13">
+        <div class="page-header">
+          <span class="page-num">13</span>
+          <h2>Desarrollo Backend</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Desarrollo de lógica de servidor y APIs para proyectos universitarios, manteniendo atención a seguridad básica y escalabilidad inicial.</p>
+
+          <div class="skill-category-card">
+            <h4>Lenguajes y Frameworks</h4>
+            <div class="pill-list">
+              <span class="pill">Python</span><span class="pill">Flask</span><span class="pill">PHP</span><span class="pill">Laravel</span><span class="pill">Java</span><span class="pill">Spring Boot</span>
+            </div>
+          </div>
+
+          <div class="proj-card">
+            <div class="proj-top">
+              <span class="proj-icon">📦</span>
+              <span class="proj-status done">Desarrollado</span>
+            </div>
+            <h3>API REST para Registro de Estudiantes</h3>
+            <p>Construí endpoints para creación, edición y consulta de estudiantes. Integré autenticación simple y validación de datos en el servidor.</p>
+            <div class="proj-tech"><span>PHP</span><span>MySQL</span><span>REST</span></div>
+          </div>
+
+          <div class="proj-card">
+            <div class="proj-top">
+              <span class="proj-icon">🧠</span>
+              <span class="proj-status done">En producción</span>
+            </div>
+            <h3>Servicio de Generación de Reportes</h3>
+            <p>Implementé un microservicio que genera reportes en PDF desde los datos de la base. Utilicé plantillas HTML y bibliotecas de generación de documentos.</p>
+            <div class="proj-tech"><span>Python</span><span>Flask</span><span>PDF</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P14: REDES Y SEGURIDAD ══════════ -->
+      <section class="page" id="p14" data-page="14">
+        <div class="page-header">
+          <span class="page-num">14</span>
+          <h2>Redes y Seguridad</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Conocimientos aplicados de redes computacionales y seguridad perimetral en proyectos académicos y de infraestructura.</p>
+
+          <div class="pill-skill-card">
+            <h4>Áreas de experiencia</h4>
+            <div class="pill-list">
+              <span class="pill">TCP/IP</span><span class="pill">Subredes</span><span class="pill">Firewall</span><span class="pill">SSH</span><span class="pill">VPN</span><span class="pill">Seguridad de red</span>
+            </div>
+          </div>
+
+          <div class="logros-featured-grid">
+            <div class="logro-big">
+              <div class="logro-big-icon">🛡️</div>
+              <div>
+                <span class="logro-tag">SEGURIDAD</span>
+                <h3>Política de Acceso Seguro</h3>
+                <p>Definí y documenté una política de acceso a servidores y dispositivos de red para prácticas de laboratorio. Incluye uso de SSH, autenticación por clave pública y reglas básicas de firewall.</p>
+              </div>
+            </div>
+            <div class="logro-big">
+              <div class="logro-big-icon">🌐</div>
+              <div>
+                <span class="logro-tag">REDES</span>
+                <h3>Diseño de Red LAN</h3>
+                <p>Planifiqué la topología de una red LAN para un aula de cómputo con segmentación de tráfico entre estudiantes y servidores de laboratorio.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P15: BASES DE DATOS ══════════ -->
+      <section class="page" id="p15" data-page="15">
+        <div class="page-header">
+          <span class="page-num">15</span>
+          <h2>Bases de Datos</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Experiencia práctica con diseño, optimización y consultas SQL en proyectos universitarios y personales.</p>
+
+          <div class="skills-bottom-grid">
+            <div class="pill-skill-card">
+              <h4>Modelado de datos</h4>
+              <div class="pill-list">
+                <span class="pill">Entidades</span><span class="pill">Relaciones</span><span class="pill">Normalización</span><span class="pill">Diagrama ER</span>
+              </div>
+            </div>
+            <div class="pill-skill-card">
+              <h4>Optimización</h4>
+              <div class="pill-list">
+                <span class="pill">Índices</span><span class="pill">Joins</span><span class="pill">Vistas</span><span class="pill">Consultas</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-grid">
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Administración MySQL</h4>
+                <span class="exp-period">2024</span>
+              </div>
+              <p class="exp-org">Laboratorio de Bases de Datos</p>
+              <p>Desarrollé y optimicé un esquema de base de datos para un sistema de inventarios. Ajusté índices y mejoré tiempos de respuesta en consultas de selección.</p>
+            </div>
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Consultas y Reportes</h4>
+                <span class="exp-period">2024</span>
+              </div>
+              <p class="exp-org">Proyecto Académico</p>
+              <p>Creé consultas complejas para generar reportes de asistencia y calificaciones. Generé vistas SQL reutilizables para consultas frecuentes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P16: AUTOMATIZACIÓN ══════════ -->
+      <section class="page" id="p16" data-page="16">
+        <div class="page-header">
+          <span class="page-num">16</span>
+          <h2>Automatización</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Automatizo tareas repetitivas con scripts y pequeñas herramientas para reducir errores y acelerar resultados.</p>
+
+          <div class="pill-skill-card">
+            <h4>Tecnologías utilizadas</h4>
+            <div class="pill-list">
+              <span class="pill">Bash</span><span class="pill">Python</span><span class="pill">Cron</span><span class="pill">Docker Compose</span><span class="pill">Shell</span>
+            </div>
+          </div>
+
+          <div class="logros-list">
+            <div class="logro-item">
+              <span class="li-icon">⚡</span>
+              <div>
+                <h4>Automatización de Backups</h4>
+                <p>Script que exporta bases de datos, comprime archivos de configuración y sube los respaldos a una carpeta segura. Se ejecuta automáticamente cada noche.</p>
+                <span class="li-year">2024</span>
+              </div>
+            </div>
+            <div class="logro-item">
+              <span class="li-icon">🧹</span>
+              <div>
+                <h4>Limpieza de Logs</h4>
+                <p>Desarrollé un script para archivar y eliminar logs antiguos en servidores, manteniendo espacio disponible y registros ordenados.</p>
+                <span class="li-year">2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P17: METODOLOGÍAS ══════════ -->
+      <section class="page" id="p17" data-page="17">
+        <div class="page-header">
+          <span class="page-num">17</span>
+          <h2>Metodologías</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Aplicación de metodologías ágiles y buenas prácticas organizadas en proyectos académicos y de equipo.</p>
+
+          <div class="soft-grid">
+            <div class="soft-card"><span class="soft-icon">📋</span><p class="soft-name">Scrum</p></div>
+            <div class="soft-card"><span class="soft-icon">🧭</span><p class="soft-name">Kanban</p></div>
+            <div class="soft-card"><span class="soft-icon">🛠️</span><p class="soft-name">GitFlow</p></div>
+            <div class="soft-card"><span class="soft-icon">📝</span><p class="soft-name">Documentación</p></div>
+            <div class="soft-card"><span class="soft-icon">📈</span><p class="soft-name">Entregas iterativas</p></div>
+            <div class="soft-card"><span class="soft-icon">💬</span><p class="soft-name">Reuniones de retro</p></div>
+            <div class="soft-card"><span class="soft-icon">🔍</span><p class="soft-name">Revisión de código</p></div>
+            <div class="soft-card"><span class="soft-icon">🧠</span><p class="soft-name">Planificación</p></div>
+          </div>
+
+          <div class="talleres-section">
+            <p class="dc-label">PROYECTOS CON METODOLOGÍA ÁGIL</p>
+            <div class="taller-list">
+              <div class="taller-item">
+                <span class="tl-dot-mini"></span>
+                <div>
+                  <h5>Sistema de Inscripción</h5>
+                  <p>Desarrollado en sprints cortos con entrega incremental para pruebas continuas y ajuste de requisitos académicos.</p>
+                </div>
+              </div>
+              <div class="taller-item">
+                <span class="tl-dot-mini"></span>
+                <div>
+                  <h5>Portal de Cursos Online</h5>
+                  <p>Coordinación de tareas con tablero Kanban y versionado de código con ramas por funcionalidad.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P18: TRABAJO EN EQUIPO ══════════ -->
+      <section class="page" id="p18" data-page="18">
+        <div class="page-header">
+          <span class="page-num">18</span>
+          <h2>Trabajo en Equipo</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Experiencia colaborando con compañeros, liderando pequeñas iniciativas y coordinando entregas técnicas dentro de proyectos académicos.</p>
+
+          <div class="values-grid">
+            <div class="value-card"><span>👥</span><p>Coordinación de equipos de 3–5 personas en proyectos de laboratorio.</p></div>
+            <div class="value-card"><span>🗣️</span><p>Comunicación clara con docentes y compañeros durante el desarrollo.</p></div>
+            <div class="value-card"><span>📚</span><p>Revisión de entregables y apoyo a compañeros en tareas de programación.</p></div>
+            <div class="value-card"><span>🧭</span><p>Priorización de tareas para cumplir plazos en entregas académicas.</p></div>
+          </div>
+
+          <div class="projects-grid">
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🤝</span>
+                <span class="proj-status done">Lideré</span>
+              </div>
+              <h3>Equipo de Desarrollo Web</h3>
+              <p>Lideré el desarrollo frontend y backend de un portal estudiantil. Coordiné revisiones semanales y validé la integración de servicios.</p>
+              <div class="proj-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            </div>
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">📊</span>
+                <span class="proj-status done">Soporte</span>
+              </div>
+              <h3>Revisión de Base de Datos</h3>
+              <p>Colaboré en la normalización de la base de datos y diseñé mejoras para manejar información de usuarios y cursos.</p>
+              <div class="proj-tech"><span>SQL</span><span>MySQL</span><span>ER</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P19: RESPONSABILIDADES ══════════ -->
+      <section class="page" id="p19" data-page="19">
+        <div class="page-header">
+          <span class="page-num">19</span>
+          <h2>Responsabilidades</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Roles asumidos en proyectos y prácticas que muestran liderazgo técnico y compromiso con resultados claros.</p>
+
+          <div class="about-list">
+            <li>Planificar y ejecutar despliegues de servicios web y bases de datos.</li>
+            <li>Realizar soporte técnico para laboratorios de computación.</li>
+            <li>Documentar configuraciones y procedimientos operativos.</li>
+            <li>Colaborar en la definición de requerimientos con docentes y alumnos.</li>
+            <li>Monitorear disponibilidad de infraestructuras y resolver incidencias.</li>
+            <li>Evaluar mejoras de rendimiento en aplicaciones y entornos.</li>
+          </div>
+
+          <div class="skill-category-card">
+            <h4>Resultados entregados</h4>
+            <ul class="about-list">
+              <li>Configuración de más de 10 estaciones de trabajo en laboratorio.</li>
+              <li>Implementación de 3 servidores de prueba para cursos TI.</li>
+              <li>Documentación paso a paso para reinstalación rápida del entorno.</li>
+              <li>Soporte en más de 20 incidencias técnicas durante el año.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P20: RESULTADOS ─ MÉTRICAS ══════════ -->
+      <section class="page" id="p20" data-page="20">
+        <div class="page-header">
+          <span class="page-num">20</span>
+          <h2>Resultados</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Resultados concretos de mi trabajo técnico: eficiencia, impacto y entrega en tiempos académicos.</p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-n">+30</span>
+              <span class="stat-l">horas de soporte en laboratorio</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">7</span>
+              <span class="stat-l">proyectos entregados dentro de plazo</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">3</span>
+              <span class="stat-l">entornos de servidores desplegados</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">15</span>
+              <span class="stat-l">procedimientos documentados</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">2</span>
+              <span class="stat-l">mejoras de rendimiento aplicadas</span>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <a href="#p05" class="contact-chip">Proyectos técnicos relevantes</a>
+            <a href="#p12" class="contact-chip">Infraestructura y servidores</a>
+            <a href="#p16" class="contact-chip">Automatización operativa</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P21: SERVICIOS ══════════ -->
+      <section class="page" id="p21" data-page="21">
+        <div class="page-header">
+          <span class="page-num">21</span>
+          <h2>Implementación de Servicios</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Despliegue y operación de servicios clave en entornos de pruebas que apoyan el trabajo académico diario.</p>
+
+          <div class="projects-grid">
+            <div class="proj-card featured">
+              <div class="proj-top">
+                <span class="proj-icon">🌐</span>
+                <span class="proj-status done">Operativo</span>
+              </div>
+              <h3>Servicio Web Interno</h3>
+              <p>Instalé y configuré un servicio web con Nginx y SSL en un servidor Linux. Garantizé la disponibilidad para acceso local de estudiantes y docentes.</p>
+              <div class="proj-tech"><span>Nginx</span><span>Linux</span><span>SSL</span></div>
+            </div>
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">🗄️</span>
+                <span class="proj-status done">Configurado</span>
+              </div>
+              <h3>Servidor de Base de Datos</h3>
+              <p>Configuré MySQL y PostgreSQL para separar datos académicos de datos de usuario. Creé accesos con permisos mínimos y respaldos periódicos.</p>
+              <div class="proj-tech"><span>MySQL</span><span>PostgreSQL</span><span>Bash</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P22: RENDIMIENTO ══════════ -->
+      <section class="page" id="p22" data-page="22">
+        <div class="page-header">
+          <span class="page-num">22</span>
+          <h2>Optimización</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Mejoras en rendimiento de aplicaciones y servicios mediante ajustes prácticos y análisis de consumo.</p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-n">45%</span>
+              <span class="stat-l">reducción de tiempo de carga</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">30%</span>
+              <span class="stat-l">mejora en consultas SQL</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">18%</span>
+              <span class="stat-l">menos consumo de recursos</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">3</span>
+              <span class="stat-l">sistemas optimizados</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">1</span>
+              <span class="stat-l">entorno de pruebas ajustado</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <h4>Acciones realizadas</h4>
+            <ul class="about-list">
+              <li>Ajuste de índices y estructura de tablas en bases de datos.</li>
+              <li>Reducción de archivos temporales y logs redundantes.</li>
+              <li>Configuración de compresión en servidores web.</li>
+              <li>Monitoreo de uso de recursos con herramientas ligeras.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P23: INTEGRACIÓN ══════════ -->
+      <section class="page" id="p23" data-page="23">
+        <div class="page-header">
+          <span class="page-num">23</span>
+          <h2>Integración de Sistemas</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Integré plataformas y servicios para mejorar la experiencia de usuarios y reducir tareas manuales de coordinación.</p>
+
+          <div class="proj-card featured">
+            <div class="proj-top">
+              <span class="proj-icon">🔗</span>
+              <span class="proj-status done">Conectado</span>
+            </div>
+            <h3>Conexión de plataformas académicas</h3>
+            <p>Implementé un flujo de datos entre sistemas de calificaciones y un portal web de estudiantes. Simplifiqué la entrada de datos y la generación de reportes.</p>
+            <div class="proj-tech"><span>API</span><span>JSON</span><span>PHP</span></div>
+          </div>
+
+          <div class="proj-card">
+            <div class="proj-top">
+              <span class="proj-icon">🧩</span>
+              <span class="proj-status done">Integrado</span>
+            </div>
+            <h3>Sincronización de usuarios</h3>
+            <p>Automatizé la actualización de cuentas entre un sistema de gestión y una plataforma de aprendizaje. Eliminé la necesidad de registros duplicados.</p>
+            <div class="proj-tech"><span>MySQL</span><span>PHP</span><span>Scripts</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P24: CONFIGURACIÓN ══════════ -->
+      <section class="page" id="p24" data-page="24">
+        <div class="page-header">
+          <span class="page-num">24</span>
+          <h2>Gestión de Configuración</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Organizo la configuración de infraestructuras y aplicaciones para que sea reproducible y segura.</p>
+
+          <div class="pill-skill-card">
+            <h4>Prácticas aplicadas</h4>
+            <div class="pill-list">
+              <span class="pill">Versionado</span><span class="pill">Docker Compose</span><span class="pill">Inventarios</span><span class="pill">Documentación</span>
+            </div>
+          </div>
+
+          <div class="about-list">
+            <li>Mantengo configuraciones de servidores en Git.</li>
+            <li>Utilizo archivos de entorno para separar credenciales.</li>
+            <li>Preparo plantillas reutilizables para despliegues.</li>
+            <li>Reviso cambios antes de implementar en producción.</li>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P25: DOCUMENTACIÓN ══════════ -->
+      <section class="page" id="p25" data-page="25">
+        <div class="page-header">
+          <span class="page-num">25</span>
+          <h2>Documentación Técnica</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Creo documentación clara y útil que permite mantener proyectos y servicios sin depender de memorias individuales.</p>
+
+          <div class="talleres-section">
+            <p class="dc-label">Documentos creados</p>
+            <div class="taller-list">
+              <div class="taller-item">
+                <span class="tl-dot-mini"></span>
+                <div>
+                  <h5>Guía de Instalación</h5>
+                  <p>Instrucciones paso a paso para desplegar un entorno de laboratorio completo en Ubuntu Server.</p>
+                </div>
+              </div>
+              <div class="taller-item">
+                <span class="tl-dot-mini"></span>
+                <div>
+                  <h5>Manual de Backups</h5>
+                  <p>Descripción del procedimiento de respaldo, restauración y pruebas de integridad de datos.</p>
+                </div>
+              </div>
+              <div class="taller-item">
+                <span class="tl-dot-mini"></span>
+                <div>
+                  <h5>Política de acceso</h5>
+                  <p>Documento de permisos y mejores prácticas para el acceso seguro a servidores y redes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P26: FORMACIÓN ══════════ -->
+      <section class="page" id="p26" data-page="26">
+        <div class="page-header">
+          <span class="page-num">26</span>
+          <h2>Formación Complementaria</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Cursos y capacitaciones tomados fuera del pensum para fortalecer habilidades técnicas y de gestión.</p>
+
+          <div class="pill-skill-card">
+            <h4>Cursos recientes</h4>
+            <div class="pill-list">
+              <span class="pill">Administración avanzada de Linux</span>
+              <span class="pill">Contenedores Docker prácticos</span>
+              <span class="pill">Fundamentos de seguridad informática</span>
+              <span class="pill">Gestión de bases de datos</span>
+            </div>
+          </div>
+
+          <div class="about-list">
+            <li>Asistí a talleres de redes y arquitecturas de servidores.</li>
+            <li>Participé en un bootcamp de desarrollo backend.</li>
+            <li>Realicé entrenamientos de Git y flujo colaborativo.</li>
+            <li>Completé cursos de documentación y mejores prácticas TI.</li>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P27: MENTORÍAS ══════════ -->
+      <section class="page" id="p27" data-page="27">
+        <div class="page-header">
+          <span class="page-num">27</span>
+          <h2>Mentorías</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Lideré tutorías y acompañé a compañeros en el desarrollo de competencias técnicas y comprensión de conceptos.</p>
+
+          <div class="exp-grid">
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Tutor de Programación</h4>
+                <span class="exp-period">2024</span>
+              </div>
+              <p class="exp-org">Club de Tecnología · UNHEVAL</p>
+              <p>Ayudé a estudiantes a entender lógica de programación y estructuras de datos. Revisé ejercicios y guié en resolución de problemas.</p>
+            </div>
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Acompañamiento en proyectos</h4>
+                <span class="exp-period">2024</span>
+              </div>
+              <p class="exp-org">Grupos de trabajo</p>
+              <p>Asesoré en la definición de arquitecturas de software, elección de tecnologías y coordinación de entregas parciales.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P28: COMUNICACIÓN ══════════ -->
+      <section class="page" id="p28" data-page="28">
+        <div class="page-header">
+          <span class="page-num">28</span>
+          <h2>Comunicación Técnica</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Presento ideas técnicas de forma clara y adapto el lenguaje a audiencias académicas y técnicas.</p>
+
+          <div class="about-list">
+            <li>Preparé informes de avance para proyectos del curso.</li>
+            <li>Realicé presentaciones ante docentes y compañeros.</li>
+            <li>Definí objetivos y resultados esperados con claridad.</li>
+            <li>Documenté soluciones con lenguaje directo y ejemplos.</li>
+          </div>
+
+          <div class="skill-category-card">
+            <h4>Formatos usados</h4>
+            <ul class="about-list">
+              <li>Memorias de práctica</li>
+              <li>Documentos de diseño</li>
+              <li>Reportes de resultados</li>
+              <li>Instrucciones de uso</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P29: HERRAMIENTAS ══════════ -->
+      <section class="page" id="p29" data-page="29">
+        <div class="page-header">
+          <span class="page-num">29</span>
+          <h2>Herramientas y Plataformas</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Manejo y uso efectivo de herramientas clave para el desarrollo, documentación y colaboración técnica.</p>
+
+          <div class="pill-skill-card">
+            <h4>Herramientas principales</h4>
+            <div class="pill-list">
+              <span class="pill">VS Code</span>
+              <span class="pill">GitHub</span>
+              <span class="pill">Postman</span>
+              <span class="pill">Docker Compose</span>
+              <span class="pill">Figma</span>
+              <span class="pill">Notion</span>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <div class="proj-card featured">
+              <div class="proj-top">
+                <span class="proj-icon">🧰</span>
+                <span class="proj-status done">Utilizado</span>
+              </div>
+              <h3>Gestión de repositorios</h3>
+              <p>Mantengo mis proyectos versionados con buenas prácticas de commits, ramas y documentación. Gestiono issues y pull requests cuando corresponde.</p>
+              <div class="proj-tech"><span>Git</span><span>GitHub</span><span>Markdown</span></div>
+            </div>
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">📝</span>
+                <span class="proj-status done">Registrado</span>
+              </div>
+              <h3>Documentación colaborativa</h3>
+              <p>Uso plataformas para compartir documentación y apoyar el seguimiento de tareas en equipo, con acceso controlado y versiones claras.</p>
+              <div class="proj-tech"><span>Notion</span><span>Markdown</span><span>Docs</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P30: INNOVACIÓN ══════════ -->
+      <section class="page" id="p30" data-page="30">
+        <div class="page-header">
+          <span class="page-num">30</span>
+          <h2>Innovación Continua</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Me enfoco en mejorar procesos y proponer ajustes que optimicen el trabajo técnico y operativo en cada proyecto.</p>
+
+          <div class="values-grid">
+            <div class="value-card"><span>⚙️</span><p>Propuse mejoras de automatización para tareas repetitivas.</p></div>
+            <div class="value-card"><span>📦</span><p>Integré nuevas herramientas para facilitar pruebas y despliegues.</p></div>
+            <div class="value-card"><span>🔄</span><p>Refinamiento continuo de procesos de documentación.</p></div>
+            <div class="value-card"><span>🚀</span><p>Búsqueda de soluciones prácticas para reducir tiempos de entrega.</p></div>
+          </div>
+
+          <div class="skill-category-card">
+            <h4>Logros de mejora</h4>
+            <ul class="about-list">
+              <li>Implementé un proceso de pruebas más rápido para el equipo.</li>
+              <li>Mejoré la claridad de la documentación técnica.</li>
+              <li>Propuse cambios que redujeron pasos manuales.</li>
+              <li>Fomenté el uso de herramientas compartidas en el laboratorio.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P31: AUTOMATIZACIÓN AVANZADA ══════════ -->
+      <section class="page" id="p31" data-page="31">
+        <div class="page-header">
+          <span class="page-num">31</span>
+          <h2>Automatización Avanzada</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Diseño y despliegue de scripts y procesos automáticos para mejorar la productividad operativa del equipo.</p>
+
+          <div class="projects-grid">
+            <div class="proj-card featured">
+              <div class="proj-top">
+                <span class="proj-icon">🤖</span>
+                <span class="proj-status done">Implementado</span>
+              </div>
+              <h3>Automatización de despliegues</h3>
+              <p>Creé scripts para preparar ambientes de pruebas, instalar dependencias y ejecutar despliegues en un solo paso.</p>
+              <div class="proj-tech"><span>Bash</span><span>Makefile</span><span>Shell</span></div>
+            </div>
+            <div class="proj-card">
+              <div class="proj-top">
+                <span class="proj-icon">⚡</span>
+                <span class="proj-status done">Optimizado</span>
+              </div>
+              <h3>Pipeline local</h3>
+              <p>Implementé un flujo automatizado para pruebas y validación de cambios antes de pasarlos a entornos compartidos.</p>
+              <div class="proj-tech"><span>Git</span><span>CI</span><span>Shell</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P32: MONITOREO ══════════ -->
+      <section class="page" id="p32" data-page="32">
+        <div class="page-header">
+          <span class="page-num">32</span>
+          <h2>Monitoreo</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Superviso el estado de sistemas y servicios para detectar rápidamente problemas y actuar antes de que escalen.</p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-n">99.8%</span>
+              <span class="stat-l">disponibilidad de servicio</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">12</span>
+              <span class="stat-l">alertas diarias revisadas</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">5</span>
+              <span class="stat-l">métricas clave vigentes</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">4</span>
+              <span class="stat-l">tableros configurados</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">1</span>
+              <span class="stat-l">proceso de revisión</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <h4>Herramientas de monitoreo</h4>
+            <ul class="about-list">
+              <li>Seguimiento de logs y estado del servidor.</li>
+              <li>Verificación de rendimiento en tiempo real.</li>
+              <li>Generación de alertas para caídas de servicios.</li>
+              <li>Revisión de tendencias de uso y capacidad.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P33: SOPORTE TI ══════════ -->
+      <section class="page" id="p33" data-page="33">
+        <div class="page-header">
+          <span class="page-num">33</span>
+          <h2>Soporte TI</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Atención técnica y apoyo a usuarios internos para mantener la continuidad operativa en ambientes de laboratorio.</p>
+
+          <div class="about-list">
+            <li>Resolución de incidencias de software y hardware.</li>
+            <li>Asistencia en la instalación de herramientas académicas.</li>
+            <li>Configuración de estaciones de trabajo para prácticas.</li>
+            <li>Pruebas y validación de accesos remotos.</li>
+          </div>
+
+          <div class="proj-card">
+            <div class="proj-top">
+              <span class="proj-icon">🛠️</span>
+              <span class="proj-status done">Cerrado</span>
+            </div>
+            <h3>Punto de apoyo técnico</h3>
+            <p>Gestioné solicitudes de soporte y mantuve comunicación clara para resolver problemas con rapidez.</p>
+            <div class="proj-tech"><span>Soporte</span><span>Comunicación</span><span>Documentación</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P34: GESTIÓN DE ACTIVOS ══════════ -->
+      <section class="page" id="p34" data-page="34">
+        <div class="page-header">
+          <span class="page-num">34</span>
+          <h2>Gestión de Activos</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Manejo inventarios y activos de TI para asegurar que los recursos estén documentados y disponibles cuando se usan.</p>
+
+          <div class="pill-skill-card">
+            <h4>Componentes clave</h4>
+            <div class="pill-list">
+              <span class="pill">Inventario</span>
+              <span class="pill">Etiquetado</span>
+              <span class="pill">Control</span>
+              <span class="pill">Revisión</span>
+            </div>
+          </div>
+
+          <div class="about-list">
+            <li>Registro de equipos y licencias.</li>
+            <li>Seguimiento de ubicaciones y estados.</li>
+            <li>Actualización de inventarios periódica.</li>
+            <li>Informes claros para auditorías internas.</li>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P35: AUDITORÍAS ══════════ -->
+      <section class="page" id="p35" data-page="35">
+        <div class="page-header">
+          <span class="page-num">35</span>
+          <h2>Auditorías</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Reviso configuraciones y prácticas para asegurar el cumplimiento y detectar oportunidades de mejora.</p>
+
+          <div class="skills-top-grid">
+            <div class="skill-category-card">
+              <h4>Auditorías realizadas</h4>
+              <ul class="about-list">
+                <li>Revisión de seguridad básica en servidores.</li>
+                <li>Auditoría de permisos y accesos.</li>
+                <li>Evaluación de consistencia de respaldos.</li>
+                <li>Verificación de configuración de redes.</li>
+              </ul>
+            </div>
+            <div class="skill-category-card">
+              <h4>Resultados</h4>
+              <ul class="about-list">
+                <li>Identifiqué áreas de mejora en políticas de acceso.</li>
+                <li>Propuse ajustes para reforzar la seguridad.</li>
+                <li>Documenté hallazgos con prioridad de corrección.</li>
+                <li>Generé recomendaciones prácticas para el equipo.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P36: RESOLUCIÓN ══════════ -->
+      <section class="page" id="p36" data-page="36">
+        <div class="page-header">
+          <span class="page-num">36</span>
+          <h2>Resolución de Problemas</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Soluciono incidencias y detecto causas raíz para evitar que los problemas se repitan.</p>
+
+          <div class="exp-grid">
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Diagnóstico rápido</h4>
+                <span class="exp-period">2025</span>
+              </div>
+              <p class="exp-org">Soporte y mantenimiento</p>
+              <p>Realicé análisis de fallos y propuse soluciones claras en sistemas de red y aplicaciones de laboratorio.</p>
+            </div>
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Corrección efectiva</h4>
+                <span class="exp-period">2025</span>
+              </div>
+              <p class="exp-org">Infraestructura académica</p>
+              <p>Implementé correcciones documentadas y verifiqué el restablecimiento de servicios con pruebas posteriores.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P37: PLANIFICACIÓN ══════════ -->
+      <section class="page" id="p37" data-page="37">
+        <div class="page-header">
+          <span class="page-num">37</span>
+          <h2>Planificación Técnica</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Planifico tareas, despliegues y mejoras con pasos claros y prioridades definidas.</p>
+
+          <div class="about-list">
+            <li>Definí cronogramas para despliegues de servidores.</li>
+            <li>Priorizé tareas según impacto y dependencia.</li>
+            <li>Preparé planes de contingencia para cambios críticos.</li>
+            <li>Coordiné actividades con docentes y compañeros.</li>
+          </div>
+
+          <div class="skill-category-card">
+            <h4>Elementos planificados</h4>
+            <ul class="about-list">
+              <li>Despliegue de servicios web internos.</li>
+              <li>Actualización de sistemas y software.</li>
+              <li>Revisión de inventarios y accesos.</li>
+              <li>Mantenimiento preventivo de equipos.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P38: CONTROL DE CALIDAD ══════════ -->
+      <section class="page" id="p38" data-page="38">
+        <div class="page-header">
+          <span class="page-num">38</span>
+          <h2>Control de Calidad</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Verifico que los resultados técnicos cumplan con los estándares de calidad y funcionalidad esperados.</p>
+
+          <div class="skills-bottom-grid">
+            <div class="pill-skill-card">
+              <h4>Revisión de entregas</h4>
+              <div class="pill-list">
+                <span class="pill">Pruebas</span>
+                <span class="pill">Revisión</span>
+                <span class="pill">Feedback</span>
+                <span class="pill">Iteración</span>
+              </div>
+            </div>
+            <div class="pill-skill-card">
+              <h4>Estándares</h4>
+              <div class="pill-list">
+                <span class="pill">Funcionalidad</span>
+                <span class="pill">Seguridad</span>
+                <span class="pill">Estabilidad</span>
+                <span class="pill">Documentación</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P39: TRABAJO COLABORATIVO ══════════ -->
+      <section class="page" id="p39" data-page="39">
+        <div class="page-header">
+          <span class="page-num">39</span>
+          <h2>Trabajo Colaborativo</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Trabajo de forma colaborativa con compañeros y docentes para entregar resultados más sólidos y alineados.</p>
+
+          <div class="exp-grid">
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Coordinación de equipos</h4>
+                <span class="exp-period">2025</span>
+              </div>
+              <p class="exp-org">Proyectos de laboratorio</p>
+              <p>Apoyé la organización y asignación de tareas para que los entregables se cumplieran en tiempo y forma.</p>
+            </div>
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Comunicación efectiva</h4>
+                <span class="exp-period">2025</span>
+              </div>
+              <p class="exp-org">Equipos multidisciplinarios</p>
+              <p>Mantuve comunicación clara y seguimiento de avances para alinear expectativas y resultados.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P40: CRECIMIENTO ══════════ -->
+      <section class="page" id="p40" data-page="40">
+        <div class="page-header">
+          <span class="page-num">40</span>
+          <h2>Crecimiento Profesional</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Busco aprendizaje continuo y crecimiento responsable, enfocado en mejorar capacidades técnicas y de gestión.</p>
+
+          <div class="about-list">
+            <li>Aprendí nuevas herramientas y mejores prácticas cada semestre.</li>
+            <li>Solicité retroalimentación para mejorar procesos y documentación.</li>
+            <li>Participé en actividades que amplían mis habilidades técnicas.</li>
+            <li>Propuse mejoras para los proyectos y el trabajo del equipo.</li>
+          </div>
+
+          <div class="skill-category-card">
+            <h4>Dirección de carrera</h4>
+            <ul class="about-list">
+              <li>Exploro áreas complementarias como DevOps y análisis de datos.</li>
+              <li>Planifico metas de aprendizaje y certificaciones.</li>
+              <li>Aplico nuevos conocimientos en proyectos reales.</li>
+              <li>Comparto lo aprendido con el equipo mediante documentación.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P41: INICIATIVA ══════════ -->
+      <section class="page" id="p41" data-page="41">
+        <div class="page-header">
+          <span class="page-num">41</span>
+          <h2>Iniciativa</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Tomo la iniciativa para proponer soluciones antes de que los problemas se conviertan en bloqueos.</p>
+
+          <div class="about-list">
+            <li>Identifiqué oportunidades de mejora en procesos de laboratorio.</li>
+            <li>Propuse automatizaciones para tareas repetitivas.</li>
+            <li>Tomé responsabilidad de pequeños proyectos sin supervisión constante.</li>
+            <li>Gestioné prioridades para entregar resultados con autonomía.</li>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P42: LIDERAZGO ══════════ -->
+      <section class="page" id="p42" data-page="42">
+        <div class="page-header">
+          <span class="page-num">42</span>
+          <h2>Liderazgo</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Coordino esfuerzos y apoyo al equipo para alcanzar metas técnicas y de aprendizaje compartido.</p>
+
+          <div class="exp-grid">
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Guía de equipo</h4>
+                <span class="exp-period">2025</span>
+              </div>
+              <p class="exp-org">Prácticas en grupo</p>
+              <p>Facilité la coordinación de tareas y aseguré la comunicación clara entre los miembros.</p>
+            </div>
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Mentoría activa</h4>
+                <span class="exp-period">2025</span>
+              </div>
+              <p class="exp-org">Aulas y talleres</p>
+              <p>Apoyé a compañeros con explicaciones y orientación técnica durante actividades prácticas.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P43: RESOLUCIÓN AVANZADA ══════════ -->
+      <section class="page" id="p43" data-page="43">
+        <div class="page-header">
+          <span class="page-num">43</span>
+          <h2>Resolución Avanzada</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Abordo problemas complejos con análisis y soluciones estructuradas, cuidando el impacto en el resto del sistema.</p>
+
+          <div class="skill-category-card">
+            <h4>Enfoque</h4>
+            <ul class="about-list">
+              <li>Investigo causas raíz en lugar de aplicar parches rápidos.</li>
+              <li>Reproduzco fallos para asegurar soluciones efectivas.</li>
+              <li>Documenté procedimientos de corrección para próximos casos.</li>
+              <li>Colaboro con otros para validar cambios antes de su implementación.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P44: EFICIENCIA ══════════ -->
+      <section class="page" id="p44" data-page="44">
+        <div class="page-header">
+          <span class="page-num">44</span>
+          <h2>Eficiencia</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Me concentro en optimizar recursos y tiempo para que el trabajo sea más efectivo y sustentable.</p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-n">25%</span>
+              <span class="stat-l">reducción de tareas repetitivas</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">20%</span>
+              <span class="stat-l">menos tiempo en despliegues</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">5</span>
+              <span class="stat-l">mejoras aplicadas</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">2</span>
+              <span class="stat-l">sistemas agilizados</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n">1</span>
+              <span class="stat-l">proceso documentado</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P45: CALIDAD ══════════ -->
+      <section class="page" id="p45" data-page="45">
+        <div class="page-header">
+          <span class="page-num">45</span>
+          <h2>Calidad</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Aseguro que las entregas cumplan con los criterios de calidad técnica y funcional establecidos.</p>
+
+          <div class="pill-skill-card">
+            <h4>Prácticas de calidad</h4>
+            <div class="pill-list">
+              <span class="pill">Revisión</span>
+              <span class="pill">Pruebas</span>
+              <span class="pill">Documentación</span>
+              <span class="pill">Mejora</span>
+            </div>
+          </div>
+
+          <div class="about-list">
+            <li>Verifico resultados antes de marcar tareas como finalizadas.</li>
+            <li>Comparo entregables con requisitos claros.</li>
+            <li>Solicito retroalimentación para iterar mejoras.</li>
+            <li>Aplico estándares básicos a cada solución técnica.</li>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P46: PROCESOS ══════════ -->
+      <section class="page" id="p46" data-page="46">
+        <div class="page-header">
+          <span class="page-num">46</span>
+          <h2>Procesos</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Defino y sigo procesos claros para que el trabajo sea consistente y fácil de replicar por otros.</p>
+
+          <div class="skill-category-card">
+            <h4>Elementos de proceso</h4>
+            <ul class="about-list">
+              <li>Planificación de actividades y prioridades.</li>
+              <li>Revisión previa al despliegue.</li>
+              <li>Registro de cambios y decisiones.</li>
+              <li>Retroalimentación tras cada entrega.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P47: ADAPTABILIDAD ══════════ -->
+      <section class="page" id="p47" data-page="47">
+        <div class="page-header">
+          <span class="page-num">47</span>
+          <h2>Adaptabilidad</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Me adapto con rapidez a nuevas herramientas, requerimientos y cambios en el entorno de trabajo.</p>
+
+          <div class="about-list">
+            <li>Aprendí nuevas tecnologías según lo requería el proyecto.</li>
+            <li>Reajusté prioridades cuando cambió el alcance.</li>
+            <li>Supporteé cambios de equipo con actitud positiva.</li>
+            <li>Integré mejoras sin perder foco en el objetivo.</li>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P48: COLABORACIÓN ══════════ -->
+      <section class="page" id="p48" data-page="48">
+        <div class="page-header">
+          <span class="page-num">48</span>
+          <h2>Colaboración</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Colaboro eficazmente con equipos de distintos roles para lograr resultados integrados y coherentes.</p>
+
+          <div class="exp-grid">
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Comunicación clara</h4>
+                <span class="exp-period">2025</span>
+              </div>
+              <p class="exp-org">Equipos universitarios</p>
+              <p>Compartí actualizaciones y documenté avances con claridad para el grupo.</p>
+            </div>
+            <div class="exp-card">
+              <div class="exp-top">
+                <h4>Apoyo mutuo</h4>
+                <span class="exp-period">2025</span>
+              </div>
+              <p class="exp-org">Proyectos compartidos</p>
+              <p>Trabajé junto al equipo para resolver problemas y mejorar entregables conjuntos.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P49: METAS ══════════ -->
+      <section class="page" id="p49" data-page="49">
+        <div class="page-header">
+          <span class="page-num">49</span>
+          <h2>Metas</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Establezco metas claras que me ayudan a mantener el enfoque y avanzar con coherencia hacia objetivos técnicos.</p>
+
+          <div class="about-list">
+            <li>Definí metas de aprendizaje para cada semestre.</li>
+            <li>Planifiqué pasos claros para proyectos importantes.</li>
+            <li>Revisé progresos y ajusté prioridades.</li>
+            <li>Mantengo el enfoque en resultados prácticos.</li>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ P50: VISIÓN ══════════ -->
+      <section class="page" id="p50" data-page="50">
+        <div class="page-header">
+          <span class="page-num">50</span>
+          <h2>Visión</h2>
+        </div>
+        <div class="page-body">
+          <p class="section-intro-text">Mi visión es contribuir con soluciones técnicas responsables y crecer hacia roles de mayor impacto en tecnología.</p>
+
+          <div class="skill-category-card">
+            <h4>Objetivos futuros</h4>
+            <ul class="about-list">
+              <li>Seguir desarrollando habilidades en infraestructura y software.</li>
+              <li>Buscar roles que permitan liderar proyectos de TI.</li>
+              <li>Participar en iniciativas de mejora continua y automatización.</li>
+              <li>Construir resultados medibles y de impacto real.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2025 · <strong>Edvin Alejandro Capcha Osorio</strong> · Ingeniería en Sistemas · UNHEVAL · Huánuco, Perú</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
